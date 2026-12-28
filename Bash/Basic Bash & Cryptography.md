@@ -35,9 +35,18 @@ The following commands allowed me to
 6. **mv backup.txt old-notes.txt** - moves/renames the file from backup-txt to old-notes.txt
 7. **rm -i old-notes.txt** - removes the file, -i asks first. Enter y to delete or n to keep.
 
-## Search and combine
+## Search and Combine
 _~continued_
 
 <img width="650" height="594" alt="image" src="https://github.com/user-attachments/assets/65e78784-3642-4169-bb5b-ff9a557ef0e5" />
 
-1. 
+These commands further allowed me to
+1. **grep 'second' notes.txt** - shows only the lines containing the string 'second'.
+2. **cat notes.txt | wc -l** - prints the word count but specifically (-l) lines only.
+3. **history | tail -n 20** - prints the command history up to the 20th line.
+
+## Permission and Scripts
+_~continued_
+
+<img width="651" height="404" alt="image" src="https://github.com/user-attachments/assets/ca6d1fe8-4ca0-4db8-a15a-4bf553a8b919" />
+
