@@ -4,7 +4,7 @@ Learning how to set-up a Linux OS on a VM to familiarize myself on how different
 ## Project Information
 - **Name** - Virtual Linux Lab (_self-study_)
 - **Operating System** - Ubuntu Linux
-- **Virtualization Software** - VMware Workstation Pro
+- **Virtualization Software** - VMware Workstation Pro 26H1
 
 ## Hardware and Software
 - Computer Desktop
@@ -18,3 +18,4 @@ Learning how to set-up a Linux OS on a VM to familiarize myself on how different
 ## Implementation with Screenshots
 Download pre-requisite files for a smooth set-up.
 
+<img width="605" height="33" alt="image" src="https://github.com/user-attachments/assets/ff09dd20-671a-49f8-9969-22eeec98f3aa" />
