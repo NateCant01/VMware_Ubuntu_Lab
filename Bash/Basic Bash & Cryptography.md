@@ -33,7 +33,7 @@ The following commands allowed me to -
 4. **cat notes.txt** - shows what in inside the file.
 5. **cp notes.txt backup.txt** - copies contents of notes.txt into a new file named backup.txt.
 6. **mv backup.txt old-notes.txt** - moves/renames the file from backup-txt to old-notes.txt.
-7. **rm -i old-notes.txt** - removes the file, -i asks first. Enter y to delete or n to keep.
+7. **rm -i old-notes.txt** - removes the file, **-i** asks first. Enter y to delete or n to keep.
 
 ## Search and Combine
 _~continued_
@@ -92,5 +92,22 @@ Next we want to ask for a passphrase to protect the newly created key.
 
 4. **openssl req -in my.csr -noout -text -verify** -
     - **-in my.csr** - reads the request.
+    - **-noout** - hides the encoded block
     - **-text** - prints out request as a readable text form.
     - **-verify** - checks the signature to verify that the request was signed by the matching private key and hasn't been altered.
+
+## Test Hashing
+
+<img width="914" height="269" alt="image" src="https://github.com/user-attachments/assets/1dcedf22-8ca2-4b4e-a7cd-74ece9d42fde" />
+
+1. **echo 'hello' > note.txt** - writes hello in a file
+2. **sha256sum note.txt | tee hashes.txt** - calculates the files SHA-256 hash, shown as 64 characters and saves it to hashes.txt
+3. **echo 'hellp' > note.txt** - overwrites text in note.txt file from 'hello' to 'hellp'.
+4. **sha256sum note.txt | tee -a hashes.txt** - recalculates the files SHA-256 hash, shown as 64 characters and appends the new hash to hashes.txt so that the previously saved hash isn't overwritten.
+5. **cat hashes.txt** - prints out both results saved to the hashes.txt file for easy comparison.
+
+## Basic Cryptography Summary
+
+- Learned how to use the OpenSSL Toolkit to create an RSA key pair and save it privately.
+- Verified that the CSR's signature matches the public key, to show it hasn't been altered
+- Learned how to print the 256 character fingerprint of a file, then print, save, and append outputs to files.
